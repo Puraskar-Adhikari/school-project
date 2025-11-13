@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Image Setup - Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c5282;
+            border-bottom: 3px solid #ed8936;
+            padding-bottom: 10px;
+        }
+        .step {
+            background: #f0f7ff;
+            border-left: 4px solid #2c5282;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .step h3 {
+            margin-top: 0;
+            color: #2c5282;
+        }
+        .code {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+        .error {
+            background: #ffe0e0;
+            border-left: 4px solid #e53e3e;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            color: #c53030;
+        }
+        .success {
+            background: #e0ffe0;
+            border-left: 4px solid #38a169;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            color: #276749;
+        }
+        .image-check {
+            margin: 20px 0;
+            padding: 15px;
+            border: 2px dashed #ed8936;
+            border-radius: 4px;
+            text-align: center;
+        }
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        .checklist li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .checklist li:before {
+            content: "☐ ";
+            color: #ed8936;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ School Image Setup Guide</h1>
+        
+        <div class="error">
+            <strong>⚠️ Current Problem:</strong> The school building image is not displaying on the website.
+        </div>
+
+        <h2>Why The Image Isn't Showing</h2>
+        <p>The website is looking for a file called <code>school-building.jpg</code> in the <code>c:\html\</code> folder, but the file doesn't exist or isn't in the right location.</p>
+
+        <h2>Solution: Save The Image File</h2>
+
+        <div class="step">
+            <h3>Step 1: Get The Image File</h3>
+            <p>You have the school image (yellow building with buses). You need to save it as a file.</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 2: Save The Image</h3>
+            <ul>
+                <li>Right-click on the school image file/link</li>
+                <li>Select <strong>"Save image as..."</strong> or <strong>"Download"</strong></li>
+                <li>Location: <code>c:\html\</code></li>
+                <li>Filename: <code><strong>school-building.jpg</strong></code> (EXACTLY this)</li>
+                <li>File Type: JPEG image (.jpg)</li>
+                <li>Click <strong>"Save"</strong></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Verify The File</h3>
+            <ol>
+                <li>Open Windows Explorer (File Manager)</li>
+                <li>Navigate to: <code>c:\html\</code></li>
+                <li>Look for: <code>school-building.jpg</code></li>
+                <li>You should see it in the file list</li>
+            </ol>
+        </div>
+
+        <div class="image-check">
+            <h3>📂 Your c:\html\ folder should contain:</h3>
+            <code style="display: block; text-align: left; background: #f9f9f9; padding: 10px; border-radius: 4px; margin: 10px 0;">
+                structure.html<br>
+                style.css<br>
+                script.js<br>
+                README.md<br>
+                <strong style="color: #38a169;">school-building.jpg ← THIS FILE</strong><br>
+                SETUP_COMPLETE.md<br>
+                images.html
+            </code>
+        </div>
+
+        <div class="step">
+            <h3>Step 4: Test Your Website</h3>
+            <ol>
+                <li>Double-click <code>c:\html\structure.html</code></li>
+                <li>Wait for page to load</li>
+                <li>You should see the yellow school building on the first page</li>
+            </ol>
+        </div>
+
+        <h2>✅ Checklist</h2>
+        <ul class="checklist">
+            <li>I have the school image file (yellow building with buses)</li>
+            <li>I have saved it as <code>school-building.jpg</code></li>
+            <li>I saved it in <code>c:\html\</code> folder</li>
+            <li>The file is in the same folder as <code>structure.html</code></li>
+            <li>The filename is exactly <code>school-building.jpg</code> (lowercase, .jpg extension)</li>
+            <li>I have verified the file exists in c:\html\</li>
+            <li>I have opened structure.html in my browser</li>
+        </ul>
+
+        <h2>Image Locations on Website</h2>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background: #f0f7ff;">
+                <th style="border: 1px solid #ddd; padding: 10px; text-align: left;">Location</th>
+                <th style="border: 1px solid #ddd; padding: 10px; text-align: left;">What You'll See</th>
+                <th style="border: 1px solid #ddd; padding: 10px; text-align: left;">Code Line</th>
+            </tr>
+            <tr>
+                <td style="border: 1px solid #ddd; padding: 10px;"><strong>First Page (Hero)</strong></td>
+                <td style="border: 1px solid #ddd; padding: 10px;">School building as background</td>
+                <td style="border: 1px solid #ddd; padding: 10px;">Line 43</td>
+            </tr>
+            <tr style="background: #f9f9f9;">
+                <td style="border: 1px solid #ddd; padding: 10px;"><strong>About Section</strong></td>
+                <td style="border: 1px solid #ddd; padding: 10px;">Large school photo</td>
+                <td style="border: 1px solid #ddd; padding: 10px;">Line 83</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid #ddd; padding: 10px;"><strong>Infrastructure</strong></td>
+                <td style="border: 1px solid #ddd; padding: 10px;">School building photo</td>
+                <td style="border: 1px solid #ddd; padding: 10px;">Line 340</td>
+            </tr>
+            <tr style="background: #f9f9f9;">
+                <td style="border: 1px solid #ddd; padding: 10px;"><strong>Gallery</strong></td>
+                <td style="border: 1px solid #ddd; padding: 10px;">First gallery image</td>
+                <td style="border: 1px solid #ddd; padding: 10px;">Line 452</td>
+            </tr>
+        </table>
+
+        <h2>Troubleshooting</h2>
+        
+        <div class="step">
+            <h3>Image Still Not Showing?</h3>
+            <ul>
+                <li><strong>Check filename:</strong> Is it exactly <code>school-building.jpg</code>? (case-sensitive, no spaces)</li>
+                <li><strong>Check location:</strong> Is the file in <code>c:\html\</code>?</li>
+                <li><strong>Check file format:</strong> Is it a JPG/JPEG image?</li>
+                <li><strong>Try refresh:</strong> Press <strong>Ctrl+F5</strong> to hard refresh browser</li>
+                <li><strong>Clear cache:</strong> Close and reopen browser</li>
+                <li><strong>Try different browser:</strong> Test in Chrome, Firefox, Edge</li>
+            </ul>
+        </div>
+
+        <div class="success">
+            <strong>✅ Once the file is saved:</strong> The school building image will automatically appear in all 4 locations on your website!
+        </div>
+
+        <h2>File Format Requirements</h2>
+        <div class="code">
+Filename: school-building.jpg
+Format: JPEG (.jpg or .jpeg)
+Location: c:\html\
+Size: Any size works (will resize automatically)
+        </div>
+
+        <p style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #666;">
+            <strong>Need help?</strong> Make sure to:
+            1) Save the image as school-building.jpg
+            2) Save it in c:\html\ folder
+            3) Refresh your browser with Ctrl+F5
+        </p>
+    </div>
+</body>
+</html>

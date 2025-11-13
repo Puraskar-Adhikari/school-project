@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shree Nawaratna Secondary School - Quality education in Butwal 12, Tamnagar, Rupendehi, Nepal">
+  <title>Shree Nawaratna Secondary School | Butwal</title>
+  <!-- Classic fonts: Merriweather for headings, Inter for body -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Open Graph & Twitter cards for social previews -->
+  <!-- Replace the content URLs with your public site URL after deployment -->
+  <meta property="og:title" content="Shree Nawaratna Secondary School — Butwal" />
+  <meta property="og:description" content="Education, Knowledge and Wisdom for Excellence. Visit our school's website for admissions, faculty, gallery and contact." />
+  <meta property="og:image" content="REPLACE_WITH_PUBLIC_URL/4112.jpg" />
+  <meta property="og:url" content="REPLACE_WITH_PUBLIC_URL/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shree Nawaratna Secondary School — Butwal" />
+  <meta name="twitter:description" content="Education, Knowledge and Wisdom for Excellence. Visit our school's website for admissions, faculty, gallery and contact." />
+  <meta name="twitter:image" content="REPLACE_WITH_PUBLIC_URL/4112.jpg" />
+  <script defer src="script.js"></script>
+  <!-- School image: 4112.jpg -->
+  <script>
+    // Display school image (4112.jpg) on page load
+    window.addEventListener('DOMContentLoaded', function() {
+      // Hero slide background
+      const heroSlide = document.querySelector('.slide.active');
+      if (heroSlide) {
+        heroSlide.style.backgroundImage = "linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('4112.jpg')";
+      }
+      
+      // About section image placeholder
+      const aboutPlaceholder = document.querySelector('.image-removed-placeholder');
+      if (aboutPlaceholder) {
+        aboutPlaceholder.innerHTML = '';
+        aboutPlaceholder.style.background = "url('4112.jpg')";
+        aboutPlaceholder.style.backgroundSize = 'cover';
+        aboutPlaceholder.style.backgroundPosition = 'center';
+      }
+      
+      // Gallery first image placeholder
+      const galleryPlaceholder = document.querySelector('.gallery-placeholder');
+      if (galleryPlaceholder) {
+        galleryPlaceholder.innerHTML = '';
+        galleryPlaceholder.style.background = "url('4112.jpg')";
+        galleryPlaceholder.style.backgroundSize = 'cover';
+        galleryPlaceholder.style.backgroundPosition = 'center';
+      }
+      
+      // Infrastructure placeholder
+      const infraPlaceholder = document.querySelector('.infra-placeholder');
+      if (infraPlaceholder) {
+        infraPlaceholder.innerHTML = '';
+        infraPlaceholder.style.backgroundImage = "url('4112.jpg')";
+        infraPlaceholder.style.backgroundSize = 'cover';
+        infraPlaceholder.style.backgroundPosition = 'center';
+      }
+
+      // Make the header logo scroll to top on click/touch (accessibility preserved)
+      const logoBtn = document.querySelector('.logo-btn');
+      if (logoBtn) {
+        logoBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    });
+  </script>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">
+          <button class="logo-btn" aria-label="Scroll to top" title="Back to top">
+            <img src="2.png" alt="Shree Nawaratna Secondary School Logo" style="max-height: 80px; width: auto; object-fit: contain; display: block;">
+          </button>
+        </div>
+        <div>
+          <h1>Shree Nawaratna Secondary School</h1>
+          <p class="motto">Education, Knowledge and Wisdom for Excellence</p>
+          <p class="location">Tamnagar-12, Butwal, Rupendehi, Nepal</p>
+        </div>
+      </div>
+
+  <div class="lines-overlay" aria-hidden="true"></div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">☰ Menu</button>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#infrastructure">Infrastructure</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+      <div class="hero-slider" role="region" aria-roledescription="carousel" aria-label="School highlights">
+  <div class="slide active" style="background-size: cover; background-position: center; background-attachment: fixed;">
+          <div class="slide-caption">
+            <h2>Welcome to Shree Nawaratna Secondary School</h2>
+            <span class="glow-underline" aria-hidden="true"></span>
+            <p>Excellence in education for generations</p>
+            <p style="font-size: 1rem; margin-top: 1rem; font-weight: 500;">Tamnagar-12, Butwal, Rupendehi, Nepal</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1600&auto=format&fit=crop');">
+          <div class="slide-caption">
+            <h2>Vibrant School Life</h2>
+            <span class="glow-underline" aria-hidden="true"></span>
+            <p>Sports, culture and strong academics</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1600&auto=format&fit=crop');">
+          <div class="slide-caption">
+            <h2>Modern Labs & Library</h2>
+            <p>Resources that empower learning</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-links">
+        <a href="#admissions" class="btn btn-primary neon-btn">Online Admissions</a>
+        <a href="#notices" class="btn btn-secondary neon-btn">Latest Notices</a>
+        <a href="#contact" class="btn btn-secondary neon-btn">Contact Us</a>
+      </div>
+
+      <div class="ticker">
+        <div class="ticker-label">Latest Updates:</div>
+        <div class="ticker-inner">
+          <span>📢 Admissions Open for 2082 BS • 📅 Parent-Teacher Meeting on 25th Mangsir • 📊 Mid-term results published</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About Us</h2>
+      <div class="grid-2">
+        <div>
+          <div class="image-removed-placeholder" role="img" aria-label="School image removed" style="width:100%; height:300px; border-radius:8px; background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%); display:flex; align-items:center; justify-content:center; font-size:48px; color:#fff; margin-bottom:1.5rem;">🏫</div>
+          <div class="about-content">
+            <h3>Our Institution</h3>
+            <p>Shree Nawaratna Secondary School, located in Tamnagar (Butwal-12), Rupendehi District, Nepal, has been serving the community with quality education for many years. We are committed to holistic development of students with focus on academics, character building, and skill development.</p>
+            
+            <h3>Mission, Vision & Values</h3>
+            <div class="mvv-grid">
+              <div class="mvv-card">
+                <h4>🎯 Mission</h4>
+                <p>To foster lifelong learners and responsible leaders with values, knowledge and skills for sustainable development.</p>
+              </div>
+              <div class="mvv-card">
+                <h4>🌟 Vision</h4>
+                <p>To be the leading educational institution in the region, recognized for academic excellence and character development.</p>
+              </div>
+              <div class="mvv-card">
+                <h4>💎 Values</h4>
+                <p>Respect, Integrity, Curiosity, Community Service, Excellence</p>
+              </div>
+            </div>
+
+            <h3>Accreditation</h3>
+            <p>Affiliated with National Examination Board (NEB), Nepal. Licensed & Recognized by Rupendehi District Education Office.</p>
+          </div>
+        </div>
+
+        <aside class="about-sidebar">
+          <div class="principal-message">
+            <h3>Principal's Message</h3>
+            <p>"Welcome to Shree Nawaratna Secondary School. We believe in nurturing not just academic excellence, but also the character and creativity of every student. Our dedicated faculty and supportive environment ensure that every child receives personalized attention."</p>
+            <p><strong>— Bhabishwar Banjade</strong></p>
+            <p><em>Principal, Shree Nawaratna Secondary School</em></p>
+          </div>
+
+          <div class="achievements-box">
+            <h4>🏆 Achievements & Awards</h4>
+            <ul>
+              <li>Consistent SLC/SEE top performers</li>
+              <li>District Science Fair Winner (2080 BS)</li>
+              <li>Inter-school Football Tournament Champions (2081 BS)</li>
+              <li>Best Cultural Program Award (2080 BS)</li>
+              <li>ICT Integration in Education Award</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Academics</h2>
+        
+        <div class="grid-3">
+          <div class="card">
+            <h3>📚 Courses Offered</h3>
+            <ul>
+              <li><strong>Lower Secondary (Grades 7-8)</strong> - All subjects</li>
+              <li><strong>Secondary (Grades 9-10)</strong> - Science, Management, Humanities</li>
+            </ul>
+            <p class="small-text">Curriculum aligned with NEB standards • SLC/SEE Preparation</p>
+          </div>
+
+          <div class="card">
+            <h3>🏫 Departments</h3>
+            <ul>
+              <li>Science Department</li>
+              <li>Mathematics</li>
+              <li>Management & Social Studies</li>
+              <li>Languages (Nepali, English)</li>
+              <li>Physical Education</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>📅 Academic Calendar</h3>
+            <p><strong>Academic Year:</strong> Shrawan to Ashar</p>
+            <p><strong>Terms:</strong> First, Second, Third</p>
+            <p><strong>Exams:</strong> Monthly assessments, Term exams, Final SEE/SLC</p>
+            <p><a href="#" class="small-link">Download Full Calendar</a></p>
+          </div>
+        </div>
+
+        <div class="academics-extra">
+          <h3>Additional Resources</h3>
+          <ul>
+            <li><a href="#">View Syllabus & Curriculum PDFs</a></li>
+            <li><a href="#">Examination Information & Schedule</a></li>
+            <li><a href="#">Results & Grade Display</a></li>
+            <li><a href="#">E-learning Portal Access</a></li>
+          </ul>
+        </div>
+
+        <!-- Smart Boards & Smart Classrooms Section -->
+        <div class="smart-classrooms-section">
+          <div class="smart-classroom-content">
+            <h3>🎓 Smart Boards & Smart Classrooms</h3>
+            <p>Our school is equipped with advanced <strong>smart boards</strong> in classrooms, transforming the way students learn and teachers teach. These interactive display systems create a more <strong>engaging and effective</strong> learning environment that bridges traditional and digital education.</p>
+            
+            <div class="smart-classroom-benefits">
+              <div class="benefit-item">
+                <h4>📊 Interactive Learning</h4>
+                <p>Students interact with multimedia content, animations, and real-time visualizations that make complex concepts easier to understand.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>🎨 Enhanced Engagement</h4>
+                <p>Interactive lessons capture student attention and encourage active participation, resulting in better retention and understanding.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>👨‍🏫 Teacher Empowerment</h4>
+                <p>Teachers can dynamically create lessons, annotate on-the-fly, and adapt teaching methods in real-time based on student feedback.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>🌐 Digital Integration</h4>
+                <p>Seamless integration with digital resources, online platforms, and collaborative tools prepares students for the modern digital world.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smart Board Image -->
+          <div class="smart-classroom-image">
+            <img src="12.jpg" alt="Smart classroom with interactive board" class="smart-board-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="section container">
+      <h2 class="section-title">Admissions</h2>
+      
+      <div class="grid-2">
+        <div class="admissions-info">
+          <h3>How to Apply</h3>
+          <ol class="steps">
+            <li><strong>Review Eligibility:</strong> Check class requirements and prerequisites</li>
+            <li><strong>Collect Documents:</strong> Birth certificate, transcripts, medical report</li>
+            <li><strong>Complete Application:</strong> Online form or physical form from school</li>
+            <li><strong>Submit & Pay:</strong> Submit documents with application fee</li>
+            <li><strong>Entrance Test (if required):</strong> For higher classes</li>
+            <li><strong>Merit List:</strong> Check published merit list on website</li>
+          </ol>
+
+          <h3>Important Dates</h3>
+          <div class="dates-box">
+            <p><strong>Application Opening:</strong> 20th Mangsir 2082 BS</p>
+            <p><strong>Application Deadline:</strong> 30th Mangsir 2082 BS</p>
+            <p><strong>Entrance Exam:</strong> 5th Poush 2082 BS</p>
+            <p><strong>Merit List Publication:</strong> 10th Poush 2082 BS</p>
+            <p><strong>Classes Begin:</strong> 15th Shrawan 2082 BS</p>
+          </div>
+
+          <h3>Fee Structure</h3>
+          <p>Competitive and transparent fee structure. Scholarship opportunities available for meritorious and economically disadvantaged students.</p>
+          <a href="#" class="btn btn-small">Download Fee Schedule</a>
+        </div>
+
+        <div class="admissions-form-container">
+          <h3>Online Application Form</h3>
+          <form id="application-form" class="form-card" novalidate>
+            <div class="form-group">
+              <label for="app-name">Full Name *</label>
+              <input type="text" id="app-name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-email">Email Address *</label>
+              <input type="email" id="app-email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-phone">Phone Number *</label>
+              <input type="tel" id="app-phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-class">Applied Class *</label>
+              <select id="app-class" name="class" required>
+                <option value="">Select Class</option>
+                <option value="7">Grade 7</option>
+                <option value="8">Grade 8</option>
+                <option value="9">Grade 9</option>
+                <option value="10">Grade 10</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="app-stream">Stream (for 9-10)</label>
+              <select id="app-stream" name="stream">
+                <option value="">Select</option>
+                <option value="science">Science</option>
+                <option value="management">Management</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="app-message">Additional Message</label>
+              <textarea id="app-message" name="message" rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Application</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Our Faculty</h2>
+        <p class="section-subtitle">Experienced educators committed to student success</p>
+
+        <div class="faculty-summary" aria-live="polite">
+          <div class="faculty-card" style="max-width:720px;margin:0 auto;text-align:center;padding:2rem;">
+            <h4>We have quality, qualified teachers and many more.</h4>
+            <p class="role">Our dedicated team brings experience and care to every classroom. For academic consultation, teachers are available during office hours — schedule an appointment with the main office.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infrastructure Section -->
+    <section id="infrastructure" class="section container">
+      <h2 class="section-title">Infrastructure & Facilities</h2>
+      <p class="section-subtitle">Well-equipped school with modern learning resources</p>
+
+      <div class="grid-3 facilities-grid">
+        <div class="facility-card">
+          <div class="facility-icon">🔬</div>
+          <h4>Science Labs</h4>
+          <p>Well-equipped physics, chemistry, and biology laboratories with modern equipment and safety measures for hands-on learning.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon">💻</div>
+          <h4>Computer Lab</h4>
+          <p>Well-equipped computer lab with internet connectivity for computer education and skill development.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon">📚</div>
+          <h4>Library & Reading Room</h4>
+          <p>Comprehensive collection of textbooks, reference materials, and periodicals. Digital library access for online resources.</p>
+        </div>
+      </div>
+
+      <!-- School Infrastructure Photo -->
+      <div style="margin: 3rem 0; text-align: center;">
+        <div class="infra-placeholder" style="max-width: 100%; height: 350px; background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: center; font-size: 80px; margin-bottom: 1rem;" aria-hidden="true">
+          🏫
+        </div>
+        <p style="margin-top: 1rem; color: var(--text-light); font-size: 0.9rem;">Our modern school building with excellent transportation facilities</p>
+      </div>
+
+      <div class="grid-3 facilities-grid">
+        <div class="facility-card">
+          <div class="facility-icon">⚽</div>
+          <h4>Sports Grounds & Facilities</h4>
+          <p>Multi-purpose playfields for football, volleyball, cricket and athletics. Indoor games room with badminton and table tennis.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon">🏛️</div>
+          <h4>Auditorium & Multipurpose Hall</h4>
+          <p>Large hall for assemblies, cultural programs, seminars and guest lectures with audio-visual equipment.</p>
+        </div>
+
+        <div class="facility-card">
+          <div class="facility-icon">🍽️</div>
+          <h4>Cafeteria & Canteen</h4>
+          <p>Hygienic cafeteria serving nutritious meals and snacks. Drinking water facility with water purification system.</p>
+        </div>
+      </div>
+
+      <div class="infrastructure-details">
+        <h3>Additional Facilities</h3>
+        <ul>
+          <li>✓ Wi-Fi enabled school</li>
+          <li>✓ First-aid & Medical room</li>
+          <li>✓ Counselor's office for student guidance</li>
+          <li>✓ Student activity center</li>
+          <li>✓ Safe drinking water system</li>
+          <li>✓ Disabled-friendly infrastructure</li>
+        </ul>
+      </div>
+
+      <!-- Smart School App Section -->
+      <div class="smart-school-section">
+        <h3>📱 Smart School App</h3>
+        <p>Our school uses the <strong>Smart School</strong> app, a comprehensive digital platform that brings students, teachers, parents, and administrators together. This innovative app makes our school environment smart and modern by providing:</p>
+        
+        <div class="smart-features">
+          <div class="smart-feature-card">
+            <h4>👨‍🎓 For Students</h4>
+            <p>Easy access to class schedules, assignments, grades, attendance records, and announcements—all in one place.</p>
+          </div>
+          <div class="smart-feature-card">
+            <h4>👨‍🏫 For Teachers</h4>
+            <p>Streamlined tools to manage classes, post assignments, track student progress, and communicate with parents.</p>
+          </div>
+          <div class="smart-feature-card">
+            <h4>👨‍👩‍👧 For Parents & Guardians</h4>
+            <p>Real-time updates on student attendance, grades, behavior, and school announcements. Stay connected with teachers anytime.</p>
+          </div>
+        </div>
+        
+        <p style="margin-top: 1.5rem; text-align: center; font-style: italic; color: var(--text-muted);">The Smart School app fosters transparency, communication, and accountability—creating a modern and connected school community.</p>
+      </div>
+    </section>
+
+    <!-- Notices & Events Section -->
+    <section id="notices" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Notices & Events</h2>
+
+        <div class="notices-layout">
+          <!-- Main Content Area -->
+          <div class="notices-main">
+            <h3>📅 Upcoming Events Calendar</h3>
+            <div class="event-calendar">
+              <div class="event-item">
+                <span class="event-month">Mangsir</span>
+                <div>
+                  <p><strong>25th:</strong> Parent-Teacher Meeting</p>
+                  <p><strong>28th:</strong> Quiz Competition</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <span class="event-month">Poush</span>
+                <div>
+                  <p><strong>12th:</strong> Sports Day</p>
+                  <p><strong>20th:</strong> Cultural Program</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <span class="event-month">Magh</span>
+                <div>
+                  <p><strong>5th:</strong> Science Fair</p>
+                  <p><strong>26th:</strong> Republic Day Celebration</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <span class="event-month">Phalgun</span>
+                <div>
+                  <p><strong>15th:</strong> Holi Celebration</p>
+                  <p><strong>28th:</strong> Term Exam Begins</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Notice Board - Right Side -->
+          <div class="notice-board">
+            <h3>📢 Notice Board</h3>
+            <div class="notice-container">
+              <div class="notice-item urgent">
+                <span class="notice-badge">URGENT</span>
+                <span class="date">25 Mangsir 2082</span>
+                <strong>Parent-Teacher Meeting</strong>
+                <p>All parents are invited to meet teachers and discuss student progress.</p>
+              </div>
+              <div class="notice-item">
+                <span class="date">12 Poush 2082</span>
+                <strong>Annual Sports Day</strong>
+                <p>Inter-house competitions, athletics events and prize distribution.</p>
+              </div>
+              <div class="notice-item">
+                <span class="date">20 Poush 2082</span>
+                <strong>Cultural Program</strong>
+                <p>Annual cultural program showcasing student talents in music, dance and drama.</p>
+              </div>
+              <div class="notice-item new">
+                <span class="notice-badge">NEW</span>
+                <span class="date">Now Available</span>
+                <strong>Class 10 Final Results Published</strong>
+                <p>Check results on student portal using roll number and password.</p>
+              </div>
+              <div class="notice-item">
+                <span class="date">15 Mangsir 2082</span>
+                <strong>Library Hours Extended</strong>
+                <p>Library will remain open until 6 PM during exam preparation period.</p>
+              </div>
+              <div class="notice-item">
+                <span class="date">10 Mangsir 2082</span>
+                <strong>Scholarship Applications</strong>
+                <p>Merit-based scholarship applications are now open for deserving students.</p>
+              </div>
+            </div>
+            <div class="notice-footer">
+              <a href="#" class="btn btn-small">View All Notices</a>
+            </div>
+          </div>
+        </div>
+        <!-- SEE Results Highlight -->
+        <div class="see-card card" style="margin-top:2rem;">
+          <div class="see-content" style="display:flex; gap:1rem; align-items:center; flex-direction:column; text-align:center;">
+            <div class="see-image" style="width:100%; max-width:420px; margin:0 auto;">
+              <img src="44.jpg" alt="SEE 2081 Poster" style="width:100%; border-radius:12px; box-shadow: var(--shadow); display:block;">
+            </div>
+
+            <div class="see-details" style="width:100%; max-width:680px;">
+              <h3>🎓 SEE Results — 2081</h3>
+              <p class="lead" style="margin-top:0.6rem; font-size:1.06rem; font-weight:700; color:var(--text-dark);">Top Performance — Two of our students achieved a perfect <strong>GPA 4.00</strong> in the SEE (2081 BS).</p>
+
+              <p style="margin-top:0.8rem; font-size:1rem; font-weight:600; color:var(--primary-color);">Puskar Adhikari &amp; Sakar Poudel — Congratulations!</p>
+
+              <p style="margin-top:0.6rem;color:var(--text-muted);">These outstanding results reflect focused teaching, strong guidance and student dedication. We're proud of their achievement and thankful to the staff and families who supported them.</p>
+
+              <div style="margin-top:0.8rem; display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+                <a href="44.jpg" class="btn btn-primary" target="_blank" style="display:inline-block;">View Full Poster</a>
+                <a href="#contact" class="btn btn-secondary" style="display:inline-block;">Contact School</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section container">
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-subtitle">Capturing moments of learning, growth and celebration</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-placeholder" role="img" aria-label="School gallery image removed" style="background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%); min-height: 250px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:40px; color:#fff;">🏫</div>
+        <img src="113.jpg" alt="School activity">
+        <img src="100.jpg" alt="School facilities">
+        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=800&auto=format&fit=crop" alt="Sports event">
+        <img src="11n.jpg" alt="School event">
+        <img src="101.jpg" alt="School program">
+      </div>
+    </section>
+
+    <!-- Student Corner Section -->
+    <section id="student-corner" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Student Corner</h2>
+
+        <div class="grid-3">
+          <div class="card">
+            <h4>📋 Class Timetable</h4>
+            <p>View your class routine, subject allocation and teacher schedules.</p>
+            <a href="#" class="btn btn-small">View Timetable</a>
+          </div>
+
+          <div class="card">
+            <h4>📊 Results & Downloads</h4>
+            <p>Access your exam results, transcripts, and download important forms and assignments.</p>
+            <a href="#" class="btn btn-small">Student Portal</a>
+          </div>
+
+          <div class="card">
+            <h4>🎭 Clubs & Activities</h4>
+            <p>Join debate club, science club, sports teams, cultural programs and more.</p>
+            <a href="#" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+
+        <div class="student-resources">
+          <h3>Resources for Students</h3>
+          <ul>
+            <li>📚 <a href="#">Study Materials & Notes</a></li>
+            <li>📝 <a href="#">Assignment Submissions</a></li>
+            <li>🎥 <a href="#">Video Lessons (E-learning)</a></li>
+            <li>📖 <a href="#">Digital Library Access</a></li>
+            <li>🏆 <a href="#">Student Council & Prefects</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alumni Section -->
+    <section id="alumni" class="section container">
+      <h2 class="section-title">Alumni</h2>
+      <p class="section-subtitle">Stay connected with your alma mater</p>
+
+      <div class="grid-2">
+        <div>
+          <h3>Alumni Network</h3>
+          <p>We are proud of our accomplished alumni who have excelled in various fields including education, business, engineering, medicine, and public service.</p>
+          
+          <h4>Alumni Benefits</h4>
+          <ul>
+            <li>Alumni directory & networking platform</li>
+            <li>Regular alumni meet and reunions</li>
+            <li>Career guidance and mentorship</li>
+            <li>Access to alumni portal</li>
+            <li>Exclusive alumni events and workshops</li>
+          </ul>
+
+          <h4>Notable Alumni</h4>
+          <p>Our alumni include successful doctors, engineers, educators, entrepreneurs and government officials serving Nepal and beyond.</p>
+        </div>
+
+        <div>
+          <h3>Alumni Registration Form</h3>
+          <form id="alumni-form" class="form-card" novalidate>
+            <div class="form-group">
+              <label for="alumni-name">Full Name *</label>
+              <input type="text" id="alumni-name" name="alumni-name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="alumni-email">Email Address *</label>
+              <input type="email" id="alumni-email" name="alumni-email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="alumni-batch">Graduation Year *</label>
+              <input type="text" id="alumni-batch" name="alumni-batch" placeholder="e.g., 2075 BS" required>
+            </div>
+
+            <div class="info-block">
+              <label for="alumni-class">Class (10) *</label>
+              <input type="text" id="alumni-class" name="alumni-class" required>
+            </div>
+
+            <div class="form-group">
+              <label for="alumni-profession">Current Profession</label>
+              <input type="text" id="alumni-profession" name="alumni-profession">
+            </div>
+
+            <button type="submit" class="btn btn-primary">Register as Alumni</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="grid-2 contact-grid">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            
+            <div class="info-block">
+              <h4>📍 Address</h4>
+              <p>Shree Nawaratna Secondary School<br>
+              Tamnagar-12, Butwal<br>
+              Rupendehi District, Nepal</p>
+            </div>
+
+            <div class="info-block">
+              <h4>📞 Phone</h4>
+              <p>Office: +977-71-450266</p>
+            </div>
+
+            <div class="info-block">
+              <h4>✉️ Email</h4>
+              <p><a href="mailto:nawaratnabtl@gmail.com">nawaratnabtl@gmail.com</a></p>
+            </div>
+
+            <div class="info-block">
+              <h4>🕐 Office Hours</h4>
+              <p>Monday - Friday: 9:00 AM - 4:00 PM<br>
+              Saturday: 9:00 AM - 1:00 PM<br>
+              Sunday: Closed</p>
+            </div>
+
+            <h4>🌐 Follow Us</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/profile.php?id=100084303184856" class="social-link">Facebook</a>
+              <a href="https://instagram.com" class="social-link">Instagram</a>
+              <a href="https://youtube.com" class="social-link">YouTube</a>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <h3>Send us a Message</h3>
+            <form id="contact-form" class="form-card" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Your Name *</label>
+                <input type="text" id="contact-name" name="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address *</label>
+                <input type="email" id="contact-email" name="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject *</label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Select Subject</option>
+                  <option value="admission">Admission Inquiry</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="complaint">Complaint</option>
+                  <option value="general">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea id="contact-message" name="message" rows="5" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Map removed per request; showing address only -->
+        <div class="map-container" aria-hidden="false">
+          <h3>School Location</h3>
+          <p class="location">Tamnagar-12, Butwal, Rupendehi, Nepal</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-section">
+        <h4>About School</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Student Portal</a></li>
+          <li><a href="#">E-Learning</a></li>
+          <li><a href="#">Results</a></li>
+          <li><a href="#">Notice Board</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Website</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 0.5rem;">Created by</p>
+        <p style="font-size: 0.95rem; font-weight: 600;"><strong>Puraskar Adhikari</strong></p>
+        <p style="font-size: 0.85rem; color: rgba(255,255,255,0.8);">Web Developer & Designer</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/profile.php?id=100084303184856" title="Follow on Facebook" target="_blank">f</a>
+          <a href="https://instagram.com" title="Instagram">📷</a>
+          <a href="https://youtube.com" title="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Shree Nawaratna Secondary School. All rights reserved.</p>
+      <p>Tamnagar-12, Butwal, Rupendehi, Nepal | Education, Knowledge and Wisdom for Excellence</p>
+      <p style="font-size: 0.85rem; margin-top: 1rem; color: rgba(255,255,255,0.8);">Created by <strong>Puraskar Adhikari</strong></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Image slider functionality
+    (function() {
+      const slides = document.querySelectorAll('.slide');
+      let currentSlide = 0;
+
+      function showSlide(n) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        currentSlide = (n + slides.length) % slides.length;
+        slides[currentSlide].classList.add('active');
+      }
+
+      // Auto-advance slider every 5 seconds
+      setInterval(() => {
+        showSlide(currentSlide + 1);
+      }, 5000);
+    })();
+
+    // Mobile navigation toggle
+    (function() {
+      const navToggle = document.querySelector('.nav-toggle');
+      const navList = document.querySelector('.nav-list');
+
+      navToggle.addEventListener('click', () => {
+        const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', !isOpen);
+        navList.classList.toggle('open');
+      });
+
+      // Close menu when a link is clicked
+      document.querySelectorAll('.nav-list a').forEach(link => {
+        link.addEventListener('click', () => {
+          navToggle.setAttribute('aria-expanded', 'false');
+          navList.classList.remove('open');
+        });
+      });
+    })();
+
+    // Form submission handlers (demo - shows alert)
+    ['contact-form', 'application-form', 'alumni-form'].forEach(formId => {
+      const form = document.getElementById(formId);
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          alert('Thank you! Your message has been received. We will get back to you soon.');
+          form.reset();
+        });
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href !== '#' && document.querySelector(href)) {
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Facebook integration - Load Facebook SDK and display page plugin
+    window.fbAsyncInit = function() {
+      FB.init({
+        appId: 'your_app_id',
+        xfbml: true,
+        version: 'v18.0'
+      });
+    };
+
+    // Alternative: Display Facebook Page embed (no SDK needed)
+    const fbContainer = document.getElementById('fb-page');
+    if (fbContainer) {
+      fbContainer.innerHTML = `
+        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100084303184856&tabs=timeline&width=300&height=200&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" 
+          width="100%" height="200" style="border:none;overflow:hidden; margin-top: 1rem; border-radius: 8px;" 
+          scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+        </iframe>
+      `;
+    }
+
+    // School Image Display - Ensure all images point to correct file
+    document.addEventListener('DOMContentLoaded', function() {
+      const schoolImages = document.querySelectorAll('img[alt*="School"]');
+      schoolImages.forEach(img => {
+        if (!img.src || img.src.includes('data:')) {
+          img.src = 'school-building.jpg';
+          img.onerror = function() {
+            console.warn('School image not found: school-building.jpg');
+          };
+        }
+      });
+      
+      // Update hero slider background if needed
+      const heroSlide = document.querySelector('.slide.active');
+      if (heroSlide && !heroSlide.style.backgroundImage.includes('school-building.jpg')) {
+        heroSlide.style.backgroundImage = "linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('school-building.jpg')";
+      }
+    });
+  </script>
+  <script src="enhanced-animations.js"></script>
+</body>
+</html>

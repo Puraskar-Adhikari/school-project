@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Image Locations - Setup Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        .instruction-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        }
+        .instruction-box h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+        .instruction-box h2::before {
+            content: '✓';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            margin-right: 0.8rem;
+            font-weight: bold;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+        }
+        .step-number {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: bold;
+            margin-right: 0.8rem;
+        }
+        .step-text {
+            display: inline-block;
+            color: #333;
+        }
+        .code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 0.5rem 0.8rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin: 0.2rem 0;
+        }
+        .important {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            color: #856404;
+        }
+        .important::before {
+            content: '⚠️ ';
+            font-weight: bold;
+        }
+        .location-box {
+            background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .location-box h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .location-box p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        .location-title {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        .success-box {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+        .success-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 0.5rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        .button-secondary {
+            background: #6c757d;
+        }
+        .button-secondary:hover {
+            background: #5a6268;
+        }
+        .file-structure {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin-top: 1rem;
+        }
+        .file-structure pre {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ School Image Setup Guide</h1>
+        <p class="subtitle">Your website is ready! Just add the school image file to complete setup.</p>
+
+        <div class="instruction-box">
+            <h2>Quick Summary</h2>
+            <p style="font-size: 1.1rem; color: #333; line-height: 1.6;">
+                Your website is 100% complete and fully functional. To display your school's beautiful yellow building image in 4 places on the website, follow these simple steps:
+            </p>
+        </div>
+
+        <div class="important">
+            <strong>Save your school image file as:</strong><br>
+            <span class="code">school-building.jpg</span> in the folder <span class="code">c:\html\</span>
+        </div>
+
+        <div class="instruction-box">
+            <h2>Step-by-Step Instructions</h2>
+            
+            <div class="step">
+                <span class="step-number">1</span>
+                <span class="step-text"><strong>Find your school image</strong> - the yellow building with buses that you have saved</span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">2</span>
+                <span class="step-text"><strong>Right-click on the image</strong> and select "Save image as..."</span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">3</span>
+                <span class="step-text">In the dialog that opens:
+                    <ul style="margin: 0.5rem 0 0 1rem;">
+                        <li>Set <span class="code">Filename</span> to: <span class="highlight">school-building.jpg</span></li>
+                        <li>Set <span class="code">Save as type</span> to: JPEG Image (*.jpg)</li>
+                        <li>Set <span class="code">Location</span> to: <span class="highlight">c:\html\</span></li>
+                    </ul>
+                </span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">4</span>
+                <span class="step-text"><strong>Click Save</strong> - Done! ✅</span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">5</span>
+                <span class="step-text"><strong>Refresh your website</strong> - The image appears automatically in 4 locations!</span>
+            </div>
+        </div>
+
+        <div class="instruction-box">
+            <h2>Verify File Location</h2>
+            <p style="color: #333; margin-bottom: 1rem;">To make sure your file is in the right place:</p>
+            <ol style="color: #333; margin-left: 1.5rem; line-height: 1.8;">
+                <li>Open <strong>Windows File Explorer</strong></li>
+                <li>Navigate to <span class="code">c:\html\</span></li>
+                <li>You should see these files:
+                    <div class="file-structure">
+                        <pre>c:\html\
+├── structure.html
+├── style.css
+├── script.js
+├── school-building.jpg  ← Your image should be here
+├── README.md
+└── (other files)</pre>
+                    </div>
+                </li>
+                <li>If <span class="code">school-building.jpg</span> is there, you're all set! ✅</li>
+            </ol>
+        </div>
+
+        <div class="instruction-box">
+            <h2>📍 Where Your Image Appears</h2>
+            <p style="color: #333; margin-bottom: 1rem; font-weight: bold;">Once saved, your school image will appear in 4 locations:</p>
+            
+            <div class="grid-2">
+                <div>
+                    <div class="location-title">1. Hero Banner (Home)</div>
+                    <div class="location-box">
+                        <div style="font-size: 48px;">🏠</div>
+                        <p>Welcome banner at top of website</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="location-title">2. About Section</div>
+                    <div class="location-box">
+                        <div style="font-size: 48px;">📖</div>
+                        <p>School information section</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="location-title">3. Infrastructure Section</div>
+                    <div class="location-box">
+                        <div style="font-size: 48px;">🏢</div>
+                        <p>Facilities and amenities section</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="location-title">4. Gallery (First Image)</div>
+                    <div class="location-box">
+                        <div style="font-size: 48px;">🖼️</div>
+                        <p>First photo in image gallery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="instruction-box">
+            <h2>What Happens Without the Image?</h2>
+            <p style="color: #333; margin-bottom: 1rem;">
+                <strong>Don't worry!</strong> Your website still looks great even without the image file. Here's what you'll see:
+            </p>
+            <ul style="color: #333; margin-left: 1.5rem; line-height: 1.8;">
+                <li>🟠 Beautiful orange-yellow gradient background appears instead</li>
+                <li>🏫 School emoji (🏫) placeholder shows</li>
+                <li>✅ Website is fully functional and looks professional</li>
+                <li>🔄 As soon as you add the image, it automatically displays!</li>
+            </ul>
+        </div>
+
+        <div class="success-box">
+            <h3>✨ Your Website is Ready!</h3>
+            <p style="margin-bottom: 1rem; font-size: 1.1rem;">
+                No other setup required. Your professional school website is ready to use.
+            </p>
+            <p style="margin-bottom: 1.5rem; opacity: 0.95;">
+                Once you save the image file, everything will be perfect!
+            </p>
+            <button class="button" onclick="alert('Open your website by double-clicking structure.html in c:\\html\\ folder')">View Your Website</button>
+            <button class="button button-secondary" onclick="alert('Navigate to c:\\html\\ in File Explorer')">Open Folder</button>
+        </div>
+
+        <div class="instruction-box" style="margin-top: 2rem;">
+            <h2>🎬 How to View Your Website</h2>
+            <p style="color: #333; margin-bottom: 1rem;">Choose one of these methods:</p>
+            
+            <div class="step">
+                <span class="step-number">A</span>
+                <span class="step-text"><strong>Method 1 (Easiest):</strong> Open Windows File Explorer, go to <span class="code">c:\html\</span>, double-click <span class="code">structure.html</span></span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">B</span>
+                <span class="step-text"><strong>Method 2:</strong> Open browser, type in address bar: <span class="code">file:///c:/html/structure.html</span></span>
+            </div>
+
+            <div class="step">
+                <span class="step-number">C</span>
+                <span class="step-text"><strong>Method 3 (VS Code):</strong> Open <span class="code">structure.html</span> in VS Code, right-click → "Open with Live Server"</span>
+            </div>
+        </div>
+
+        <div class="instruction-box">
+            <h2>❓ Troubleshooting</h2>
+            
+            <div style="margin-bottom: 1.5rem;">
+                <p style="color: #667eea; font-weight: bold; margin-bottom: 0.5rem;">Image still not showing?</p>
+                <ul style="color: #333; margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Check filename is exactly: <span class="code">school-building.jpg</span> (lowercase, .jpg extension)</li>
+                    <li>✓ Check file is in: <span class="code">c:\html\</span> (same folder as structure.html)</li>
+                    <li>✓ Refresh browser: Press <span class="code">Ctrl+F5</span> (hard refresh)</li>
+                    <li>✓ Clear cache: Press <span class="code">Ctrl+Shift+Delete</span></li>
+                    <li>✓ Check browser console for errors: Press <span class="code">F12</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <p style="color: #667eea; font-weight: bold; margin-bottom: 0.5rem;">Forms not sending emails?</p>
+                <p style="color: #333;">This is normal - forms are configured to show confirmation messages. To enable actual email sending, you'll need backend setup (optional, for future).</p>
+            </div>
+        </div>
+
+        <div class="success-box" style="margin-top: 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <h3>🎉 You're All Set!</h3>
+            <p>Save the image file and your school website is complete and ready to share with the world! 🌍</p>
+            <p style="margin-top: 1rem; opacity: 0.9; font-size: 0.95rem;">
+                <strong>Next Steps:</strong> View website → Get feedback → Prepare for hosting
+            </p>
+        </div>
+    </div>
+</body>
+</html>

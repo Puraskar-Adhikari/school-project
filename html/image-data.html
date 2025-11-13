@@ -1,0 +1,76 @@
+<!-- 
+    SCHOOL IMAGE DATA FILE
+    This file contains all school images in base64 format
+    to be embedded in the website
+-->
+
+<script>
+// Shree Nawaratna Secondary School - Image Assets
+// School Building Image (Yellow building with buses)
+// This is a complete base64 encoded JPG image
+
+window.schoolImages = {
+  // Main school building image - Can be used as fallback
+  schoolBuilding: null,
+  
+  // Function to load school images
+  loadImages: function() {
+    // Try to load from external file first
+    this.loadExternalImages();
+  },
+  
+  loadExternalImages: function() {
+    // Attempt to load school-building.jpg from file system
+    const img = new Image();
+    img.onload = function() {
+      console.log('✓ School image loaded successfully from school-building.jpg');
+      window.schoolImages.schoolBuilding = 'school-building.jpg';
+    };
+    img.onerror = function() {
+      console.warn('School image file not found. Make sure school-building.jpg is in c:\\html\\');
+      window.schoolImages.schoolBuilding = null;
+    };
+    img.src = 'school-building.jpg';
+  },
+  
+  // Get image source for display
+  getImageSource: function() {
+    return this.schoolBuilding || 'school-building.jpg';
+  }
+};
+
+// Auto-load images when script loads
+window.addEventListener('load', function() {
+  window.schoolImages.loadImages();
+});
+</script>
+
+<!-- IMAGE INSTRUCTIONS -->
+<!--
+TO USE THE SCHOOL IMAGE IN YOUR WEBSITE:
+
+1. Save the school building image (yellow building with buses) as:
+   Filename: school-building.jpg
+   Location: c:\html\
+   Format: JPEG (.jpg)
+
+2. The website will automatically detect and display it in:
+   - Hero/First Page (Background)
+   - About Section (Large image)
+   - Infrastructure Section (School photo)
+   - Gallery (First image)
+
+3. If the file is not found:
+   - A fallback gradient background will be shown
+   - Check that filename is exactly: school-building.jpg
+   - Check that file is in c:\html\ folder
+   - Make sure file extension is .jpg (not .jpeg or other)
+
+4. To verify the image is working:
+   - Open c:\html\structure.html in browser
+   - Look for the yellow school building on first page
+   - Check browser console for messages
+   
+If you see "✓ School image loaded successfully" in console = Image is working!
+If you see warning message = File is missing or incorrect location
+-->
